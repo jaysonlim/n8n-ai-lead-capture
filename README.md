@@ -24,3 +24,4 @@ n8n · OpenAI · Google Sheets · Gmail
 2. Connect your own OpenAI, Google Sheets, and Gmail credentials
 3. Create a Google Sheet with columns: Name, email, message, lead_score, intent
 4. Publish the workflow and use the production form URL
+5. Last updated: November 2026
